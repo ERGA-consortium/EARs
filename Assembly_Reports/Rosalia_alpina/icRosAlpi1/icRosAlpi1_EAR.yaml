@@ -1,0 +1,125 @@
+# Data stored in icRosAlpi1_EAR.pdf, written by EARpdf_to_yaml.py v26.11.11
+
+ERGA Assembly Report: v26.11.16
+Tags: ERGA-Community
+Report ID: e94bc859
+
+TxID: '1400418'
+ToLID: icRosAlpi1
+Species: Rosalia alpina
+Class: Insecta
+Order: Coleoptera
+
+Genome Traits:
+  Expected:
+    Haploid size (bp): 860,640,000
+    Haploid Number: '10 (source: ancestor)'
+    Ploidy: '2 (source: ancestor)'
+    Sample Sex: unknown
+  Observed:
+    Haploid size (bp): 752,242,654
+    Haploid Number: '10'
+    Ploidy: '2'
+    Sample Sex: XX
+
+EBP metrics:
+  EBP quality code:
+    hap1: 6.7.Q58 (estimated 6.C.Q58)
+    hap2: 6.7.Q58 (estimated 6.C.Q58)
+
+Flags:
+  - Observed sex is different from Sample sex
+  - HiFi coverage is below the EBP recommendation of >15x per haplotype
+
+Comments: "Due to the low HiFi coverage, I was uncertain whether some of the sequences should be classified\
+  \ as unlocs or as haplotigs. The X chromosome was identified (Fig. 1) by mapping the assembly against\
+  \ the Aromia moschata (GCA_965642075.1) and Anaglyptus mysticus (GCA_978041785.1). However, all alignments,\
+  \ whether generated with D-Genies or BLAST, indicate low sequence identity between the two species.\
+  \ This is likely a characteristic of the family rather than an artfact of the alignments, as a comparison\
+  \ using two genomes from the same family revealed the same pattern of low identity (Fig. 2).\r\n\r\n\
+  We are uncertain about the correct number of chromosomes. According to GoaT, a haplotype should have\
+  \ 10 chromosomes. Although there is Hi-C interaction between some of the scaffolds, we are not certain\
+  \ whether they should be joined. In several cases, a peak in the telomere track suggests that these\
+  \ scaffolds should not be joined.\r\n\r\nUpdate after review: Following the reviewer's suggestion, we\
+  \ merged the scaffolds with signal interaction."
+
+Hi-C contact map temp link:
+  hap1: https://1drv.ms/f/c/3ff63cf7f249455e/IgDkv7g0-9uQTI5isSymERZBASI3AuDKPWGuC-DYFwo146w?e=yx5inR
+  hap2: https://1drv.ms/f/c/3ff63cf7f249455e/IgDkv7g0-9uQTI5isSymERZBASI3AuDKPWGuC-DYFwo146w?e=yx5inR
+
+Metrics:
+  hap1:
+    Total bp: 747,870,445
+    GC %: '33.27'
+    Gaps/Gbp: '643.16'
+    Total gap bp: 49,000
+    Scaffolds: '220'
+    Scaffold N50: 81,247,603
+    Scaffold L50: '4'
+    Scaffold L90: '9'
+    Contigs: '701'
+    Contig N50: 2,896,198
+    Contig L50: '81'
+    Contig L90: '275'
+    QV: '58.87'
+    Kmer compl.: '81.24'
+    Kmer dupl.: 0.75%
+    BUSCO sing.: 98.17%
+    BUSCO dupl.: 0.51%
+    BUSCO frag.: 0.55%
+    BUSCO miss.: 0.77%
+  hap2:
+    Total bp: 752,242,654
+    GC %: '33.31'
+    Gaps/Gbp: '689.94'
+    Total gap bp: 52,900
+    Scaffolds: '329'
+    Scaffold N50: 81,118,813
+    Scaffold L50: '4'
+    Scaffold L90: '9'
+    Contigs: '848'
+    Contig N50: 2,473,565
+    Contig L50: '84'
+    Contig L90: '309'
+    QV: '58.70'
+    Kmer compl.: '81.36'
+    Kmer dupl.: 0.81%
+    BUSCO sing.: 98.23%
+    BUSCO dupl.: 0.74%
+    BUSCO frag.: 0.61%
+    BUSCO miss.: 0.42%
+
+K-mer tool: Merqury
+Combined (hap1+hap2):
+  QV: '58.78'
+  k-mer completeness: 99.12%
+BUSCO:
+  tool: compleasm
+  ver: NA
+  lineage: insecta_odb12
+
+FCS-GX flagged sequences:
+  hap1: '0'
+  hap2: '0'
+
+Data:
+  HiFi: 18.33 Gbp (24.4x)
+  Hi-C: 110.97 Gbp (147.5x)
+
+Pipeline: hifiasm v0.25 Hi-C mode, l3 purging, and yahs.
+
+Submitter: Henry Granger-Neto
+Affiliation: IZW
+
+Date and time: 2026-12-09 10:27:29 CET
+
+EAR review:
+  PR: https://github.com/ERGA-consortium/EARs/pull/422
+  Submitter: granger-neto
+  Submitter affiliation: IZW
+  Reviewer: Emilie Teodori
+  Reviewer affiliation: Genoscope
+  Supervisor: Diego De Panis
+  Supervisor affiliation: IZW
+  Opened: '2026-11-18'
+  Merged: '2026-12-14'

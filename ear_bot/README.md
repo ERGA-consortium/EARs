@@ -78,7 +78,7 @@ No OK is needed from supervisors any more: the bot assigns one, and another supe
 
 ## Reviewer scoring
 
-`rev/get_EAR_reviewer.py` is the single source of truth for selection and scoring; the bot imports its functions and posts its `format_report` table, so the table always names the reviewer the bot asks. The numbers live in the configuration block at the top of that script.
+`scripts/get_EAR_reviewer.py` is the single source of truth for selection and scoring; the bot imports its functions and posts its `format_report` table, so the table always names the reviewer the bot asks. The numbers live in the configuration block at the top of that script.
 
 **Eligibility** (`select_best_reviewer`):
 - `Active == 'Y'`
@@ -195,8 +195,8 @@ uv pip install -r ear_bot/requirements.txt
 **Local reviewer selection** (no GitHub App token needed):
 
 ```bash
-python rev/get_EAR_reviewer.py -i "CNAG" -t ERGA-BGE
-python rev/get_EAR_reviewer.py -i "Sanger" --supervisor --user myusername
+python scripts/get_EAR_reviewer.py -i "CNAG" -t ERGA-BGE
+python scripts/get_EAR_reviewer.py -i "Sanger" --supervisor --user myusername
 ```
 
 **Full bot logic** requires a `GITHUB_APP_TOKEN` with write access to the repository. The simplest way to test end-to-end is via `workflow_dispatch` on WF3 in a fork with the App installed. Outside office hours a WF3 run only updates labels and posts nothing.

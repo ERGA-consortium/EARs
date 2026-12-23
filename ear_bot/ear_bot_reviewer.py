@@ -56,9 +56,9 @@ import yaml
 from github import Auth, Github, GithubException, UnknownObjectException
 
 root_folder = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-sys.path.append(root_folder)
+sys.path.append(os.path.join(root_folder, "scripts"))
 import pre_review  # noqa: E402
-from rev import get_EAR_reviewer  # noqa: E402
+import get_EAR_reviewer  # noqa: E402
 
 cet = pytz.timezone("Europe/Berlin")  # Berlin time for everyone, summer time included
 
